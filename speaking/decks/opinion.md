@@ -9,5 +9,5 @@
 - Single-use plastic products should be banned unless they are needed for medical reasons  
 - Influencers should have to disclose who gives them money if they advertise products  
 - Social media should be banned for children under 15, it can damage their self-esteem and build addiction  
-- The minimal voting age should be reduced to 16, young people are often more informed than older people  
+- The minimum voting age should be reduced to 16, young people are often more informed than older people  
 - Students have too many tests, there should be one big test per semester to prepare them for maturita

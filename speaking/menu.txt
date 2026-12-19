@@ -9,6 +9,7 @@ decks/shopping_list.md | Shopping List
 decks/conditional_complete.md | Complete Conditional Sentences
 
 # Topics
+decks/opinion.md | Express Your Opinion
 decks/topic_cultures.md | Cultures and Stereotypes
 decks/topic_history.md | History and Identity
 decks/topic_films_humour.md | Films, Songs and Humour
