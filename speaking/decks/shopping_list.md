@@ -1,5 +1,5 @@
 # Shopping list (where can you get those?)
-- A dozen locally-laid eggs and a kilo of Maris Piper potatoes.  
+- A dozen locally laid eggs and a kilo of Maris Piper potatoes.  
 - Two thick-cut ribeye steaks and some marrow bones for the dog.  
 - Two fillets of wild-caught sea bass and a pint of fresh prawns.  
 - A loaf of crusty sourdough and half a dozen fruit scones.  

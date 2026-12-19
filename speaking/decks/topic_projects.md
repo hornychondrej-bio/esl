@@ -1,0 +1,13 @@
+# Projects and Learning
+- If you had a free month to learn anything, what would it be?
+- What do you know more about than most people here?
+- How do you know that a website tells the truth?
+- Do you plan your work or wait for the last minute?
+- What project are you most proud of?
+- When is it fair to use AI for schoolwork?
+- Do you prefer working alone or in a group?
+- What is the hardest part of any project: the start, the middle or the end?
+- Which question would you like to have answered?
+- Poster, video or essay?
+- Have you ever given up on something? Was it the right choice?
+- Where do you look first when you need information?

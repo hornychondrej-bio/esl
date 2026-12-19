@@ -1,0 +1,13 @@
+# Speaking in Public
+- What do you do with your hands when you speak in public?
+- What was the best presentation you have ever seen?
+- What makes you stop listening?
+- Explain your hobby in 30 seconds.
+- Sell us the thing that is closest to your left hand.
+- Is it better to be funny or clear?
+- How do you calm down before you speak?
+- Say "I'm not angry" so that nobody believes you.
+- Start a talk about potatoes. Make us want to hear more.
+- How many words belong on one slide?
+- Describe a picture in this room without pointing.
+- Would you rather sing or give a speech in front of the school?

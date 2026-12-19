@@ -1,0 +1,13 @@
+# Big Discussion Questions
+- Should phones be banned at school?
+- Should people vote from the age of 16?
+- Is it harder to be a teenager now than 30 years ago?
+- Should all education be free?
+- What is worth protesting about?
+- Can money buy happiness?
+- Is social media doing more harm than good?
+- Should everyone do a year of community service?
+- When is it right to break a rule?
+- Do we need homework?
+- What have you changed your mind about?
+- What question should we be discussing instead of this one?

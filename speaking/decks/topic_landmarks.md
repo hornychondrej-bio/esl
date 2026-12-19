@@ -1,0 +1,13 @@
+# Places and Landmarks
+- You have one hour to show a foreigner our town. Where do you go?
+- Which famous sight disappointed you?
+- What is the most beautiful natural place you have visited?
+- Which Czech landmark is better than its photos?
+- Should people pay to enter the centre of a tourist city?
+- What makes a tour guide boring?
+- Which building in our town would you knock down?
+- Which building must never be knocked down?
+- Castle, cave or national park: which do you choose for a trip?
+- What story about our region should tourists hear?
+- Do selfies ruin famous places?
+- Which British or American sight would you skip?

@@ -3,99 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teacher's Deck</title>
+    <title>Classroom Decks</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
-        <header>
-            <h1>Classroom Decks</h1>
-            <p>Select a topic to start.</p>
-        </header>
-    
-        <div class="search-wrapper">
-            <input type="text" id="search-box" placeholder="Search topics..." autocomplete="off">
-        </div>
-        
-        <div id="menu-list" class="button-grid">
+        <header class="top">
+            <div>
+                <h1>Classroom Decks</h1>
+                <p>Pick a deck, draw a card, start talking.</p>
             </div>
+            <button id="share" type="button">QR code</button>
+        </header>
+        <input type="search" id="search-box" placeholder="Search decks" aria-label="Search decks" autocomplete="off">
+        <main id="menu-list"><noscript>Please turn on JavaScript to see the decks.</noscript></main>
+        <p id="nothing" hidden>No deck matches your search.</p>
     </div>
+    <dialog id="qr-dialog" aria-label="QR code">
+        <div id="qr"></div>
+        <p id="qr-url" class="url"></p>
+        <button id="qr-close" type="button">Close</button>
+    </dialog>
 
+    <script src="qrcode.js"></script>
+    <script src="share.js"></script>
     <script>
+        // menu.txt: "# Section" starts a section, "decks/file.md | Label" adds a deck.
+        const list = document.getElementById('menu-list');
+
         async function loadMenu() {
-            const container = document.getElementById('menu-list');
-            
             try {
-                // 1. Try to fetch the file
-                const response = await fetch('menu.txt');
-                
-                // 2. Check if the file actually exists
-                if (!response.ok) {
-                    throw new Error(`Could not find menu.txt (Status: ${response.status})`);
-                }
-
-                const text = await response.text();
-                const lines = text.split('\n').filter(line => line.trim() !== '');
-
-                // 3. Check if the file is empty
-                if (lines.length === 0) {
-                    container.innerHTML = '<p style="color:red">menu.txt is empty!</p>';
-                    return;
-                }
-
-                // 4. Generate Buttons
-                lines.forEach(line => {
-                    // Check if the line has the pipe separator |
-                    if (!line.includes('|')) return;
-
-                    const [file, label] = line.split('|').map(s => s.trim());
-                    
-                    if (file && label) {
-                        const btn = document.createElement('a');
-                        btn.className = 'menu-btn';
-                        btn.innerText = label;
-                        btn.href = `stack.html?deck=${encodeURIComponent(file)}`;
-                        
-                        // --- THE MISSING LINE WAS HERE ---
-                        // We must save the label in lowercase so the search bar can find it
-                        btn.setAttribute('data-search', label.toLowerCase());
-                        
-                        container.appendChild(btn);
+                const response = await fetch('menu.txt', { cache: 'no-cache' });
+                if (!response.ok) throw new Error(response.status);
+                let grid = null;
+                const section = name => {
+                    const box = document.createElement('section');
+                    if (name) {
+                        const h = document.createElement('h2');
+                        h.textContent = name;
+                        box.append(h);
                     }
-                });
-
+                    grid = document.createElement('div');
+                    grid.className = 'decks';
+                    box.append(grid);
+                    list.append(box);
+                };
+                for (const line of (await response.text()).split('\n').map(l => l.trim())) {
+                    if (line.startsWith('#')) { section(line.replace(/^#+\s*/, '')); continue; }
+                    const [file, label] = line.split('|').map(s => s.trim());
+                    if (!file || !label) continue;
+                    if (!grid) section('');
+                    const a = document.createElement('a');
+                    a.className = 'menu-btn';
+                    a.textContent = label;
+                    a.href = `stack.html?deck=${encodeURIComponent(file)}`;
+                    grid.append(a);
+                }
             } catch (e) {
-                console.error(e);
-                container.innerHTML = `
-                    <div style="padding: 20px; background: #ffebee; color: #c62828; border-radius: 8px;">
-                        <strong>Error:</strong> Buttons couldn't load.<br><br>
-                        <em>Tech details: ${e.message}</em><br><br>
-                        <strong>Fix:</strong> If you are opening this file directly (file://), 
-                        you must use a Local Server (like VS Code Live Server) 
-                        or upload it online.
-                    </div>
-                `;
+                const p = document.createElement('p');
+                p.className = 'note';
+                p.textContent = 'The decks could not be loaded. Check your connection and reload the page. (If you opened the file directly from a disk, it needs a web server.)';
+                list.replaceChildren(p);
             }
         }
 
-        // Search Logic
-        const searchInput = document.getElementById('search-box');
-        
-        searchInput.addEventListener('input', (e) => {
-            const searchTerm = e.target.value.toLowerCase();
-            const buttons = document.querySelectorAll('.menu-btn');
-
-            buttons.forEach(btn => {
-                // --- SAFETY FIX HERE ---
-                // We add " || '' " so it never returns null, effectively preventing the crash.
-                const text = btn.getAttribute('data-search') || '';
-                
-                if (text.includes(searchTerm)) {
-                    btn.style.display = 'block';
-                } else {
-                    btn.style.display = 'none';
+        document.getElementById('search-box').addEventListener('input', e => {
+            const term = e.target.value.trim().toLowerCase();
+            let shown = 0;
+            for (const box of list.querySelectorAll('section')) {
+                let here = 0;
+                for (const a of box.querySelectorAll('.menu-btn')) {
+                    a.hidden = !a.textContent.toLowerCase().includes(term);
+                    if (!a.hidden) here++;
                 }
-            });
+                box.hidden = !here;
+                shown += here;
+            }
+            document.getElementById('nothing').hidden = shown > 0;
         });
 
         loadMenu();

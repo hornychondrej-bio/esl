@@ -1,0 +1,13 @@
+# Going Abroad
+- Would you like to study abroad? What would stop you?
+- What can't you travel without?
+- What was the best moment of your last trip?
+- What would you do if you lost your passport in London?
+- Hostel, hotel or tent?
+- How would you find a cheap room in a city you don't know?
+- Would you rather share a room or pay more?
+- What is the first thing you would cook for foreign flatmates?
+- Which summer job abroad would you never do?
+- Plane, train or bus to London?
+- What went wrong on one of your trips?
+- How much money do you need for a week in Dublin?

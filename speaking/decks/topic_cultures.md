@@ -1,0 +1,13 @@
+# Cultures and Stereotypes
+- What do foreigners usually get wrong about Czechs?
+- Which stereotype about Czechs is actually true?
+- Which Czech habit would surprise a British visitor the most?
+- What is polite here but rude somewhere else?
+- Is it OK to laugh at stereotypes about your own country?
+- Which English-speaking country would suit your personality best?
+- What does a "normal" family dinner look like in your home?
+- What would you miss most if you moved to the USA?
+- Are people in big cities really less friendly?
+- Which foreign holiday would you like to have here?
+- Where do your ideas about Americans come from?
+- What do Czechs complain about most?

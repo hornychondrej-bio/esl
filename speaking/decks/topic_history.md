@@ -1,0 +1,13 @@
+# History and Identity
+- Which historical event would you like to see with your own eyes?
+- Which event from Czech history should every foreigner know?
+- What makes you feel Czech?
+- Should countries apologise for things they did 200 years ago?
+- Should statues of controversial people be removed?
+- Does a modern country need a king or queen?
+- Can one person change history? Who did?
+- What will people in 100 years think about our time?
+- Is it good to be proud of your country?
+- Which country would be very different without immigrants?
+- What did your grandparents experience that you never will?
+- Which historical figure is overrated?

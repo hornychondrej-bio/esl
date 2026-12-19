@@ -1,0 +1,13 @@
+# Feelings
+- What was the best thing that happened this week?
+- What always puts you in a good mood?
+- Which word describes how you feel right now? Not "good" or "fine".
+- How can you tell that a friend is upset?
+- What are you looking forward to?
+- Which smell or sound brings back a memory?
+- What makes you nervous, and what helps?
+- When were you last really proud of something?
+- What is the difference between being alone and being lonely?
+- What do people do that annoys you for no good reason?
+- Which song matches your mood today?
+- How do you cheer somebody up?

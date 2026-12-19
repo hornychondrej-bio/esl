@@ -1,0 +1,13 @@
+# Listening and Accents
+- What do you listen to on the way to school?
+- Which podcast would you recommend, and to whom?
+- Which English accent is the hardest for you to understand?
+- Which accent do you like the most?
+- Do you watch films with subtitles? Which ones?
+- What helps you when you lose the thread of a talk?
+- Can you listen and do something else at the same time?
+- Who is the best speaker you have ever heard?
+- Tell the plot of the last film you saw in three sentences.
+- Which voice assistant or AI voice sounds real to you?
+- When did you last misunderstand someone in English?
+- Would you rather listen to a book or read it?

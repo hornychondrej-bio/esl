@@ -1,0 +1,13 @@
+# Lost in Translation
+- Which Czech word can't be translated into English?
+- Explain "svíčková" to someone who has never seen it.
+- Explain "pohoda" in one sentence.
+- Which film title has a strange Czech translation?
+- Have you ever interpreted for someone? How did it go?
+- How would you explain a Czech name day to an American?
+- What is the worst translation mistake you have seen?
+- Will we still need translators in 20 years?
+- How do you explain something when you don't know the word?
+- Say "it's raining cats and dogs" without using an idiom.
+- Should restaurants translate their menus?
+- Which English word do you use in Czech every day?

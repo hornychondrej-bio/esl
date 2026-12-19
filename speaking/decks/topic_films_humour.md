@@ -1,0 +1,13 @@
+# Films, Songs and Humour
+- Which film can you quote by heart?
+- Which song has a sadder meaning than people think?
+- What makes you laugh: wordplay, irony, or people falling over?
+- Which popular film or series do you think is bad, and why?
+- Is there anything comedians should never joke about?
+- Have you ever missed a joke in English? What happened?
+- Which Czech film would a foreigner never understand?
+- Do you read reviews before you watch something?
+- Is the book always better than the film?
+- Give one film three stars and defend it.
+- Which advert says one thing but means another?
+- What would you never recommend to your parents?

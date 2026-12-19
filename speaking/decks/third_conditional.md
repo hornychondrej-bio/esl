@@ -13,4 +13,4 @@
 - How would history have changed if the internet had never been invented?
 - If you had grown up with four more siblings, how would things have been different for all of you?
 - How would you have spent your last week if school had been closed?
-- What would you have done differently five years ago If you had known what you know today? 
+- What would you have done differently five years ago if you had known what you know today? 

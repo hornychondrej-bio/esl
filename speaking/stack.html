@@ -6,104 +6,111 @@
     <title>Card Deck</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="stack-mode">
-
+<body>
     <div class="container">
-        <a href="menu.html" class="back-link">← Back to Menu</a>
+        <a href="menu.html">← All decks</a>
 
-        <h1 id="deck-title">Loading...</h1>
+        <main id="stage">
+            <div class="card">
+                <div class="card-head">
+                    <h1 id="deck-title">Loading…</h1>
+                    <span id="count"></span>
+                </div>
+                <p id="question-text" aria-live="polite">Tap “Next card” to start</p>
+            </div>
+            <div class="actions">
+                <button id="prev-btn" type="button" disabled>Back</button>
+                <button id="draw-btn" type="button">Next card</button>
+            </div>
+        </main>
 
-        <div class="card-display">
-            <p id="question-text">Tap below to start</p>
+        <div class="extras">
+            <button id="toggle-list" type="button" aria-expanded="false" aria-controls="full-list">Show all cards</button>
+            <button id="full-btn" type="button" hidden>Full screen</button>
+            <button id="share" type="button">QR code</button>
         </div>
-
-        <button id="draw-btn" class="main-action-btn">Next Question</button>
-
-        <div class="list-view-container">
-            <button id="toggle-list" class="secondary-btn">Show Full List</button>
-            <ul id="full-list" class="hidden"></ul>
-        </div>
+        <ol id="full-list" hidden></ol>
     </div>
+    <dialog id="qr-dialog" aria-label="QR code">
+        <div id="qr"></div>
+        <p id="qr-url" class="url"></p>
+        <button id="qr-close" type="button">Close</button>
+    </dialog>
 
+    <script src="qrcode.js"></script>
+    <script src="share.js"></script>
     <script>
-        let questions = [];
-        let lastIndex = -1;
+        const $ = id => document.getElementById(id);
+        let cards = [];
+        let order = [];   // cards in the order they were drawn
+        let at = -1;
 
-        // 1. Get the deck filename from URL
-        const params = new URLSearchParams(window.location.search);
-        const deckFile = params.get('deck');
-
+        // Deck file: "# Title" and "- card" lines.
         async function init() {
-            if (!deckFile) return;
-
+            const file = new URLSearchParams(location.search).get('deck') || '';
             try {
-                const response = await fetch(deckFile);
-                if (!response.ok) throw new Error("File not found");
-                const text = await response.text();
-                parseMarkdown(text);
-            } catch (err) {
-                document.getElementById('deck-title').innerText = "Error loading deck";
-                console.error(err);
-            }
-        }
-
-        // 2. Parse Title (#) and List (-)
-        function parseMarkdown(text) {
-            const lines = text.split('\n');
-            const listEl = document.getElementById('full-list');
-            
-            lines.forEach(line => {
-                const trimmed = line.trim();
-                
-                // Check for H1 Title
-                if (trimmed.startsWith('# ')) {
-                    document.getElementById('deck-title').innerText = trimmed.substring(2);
-                } 
-                // Check for List Items
-                else if (trimmed.startsWith('- ')) {
-                    const q = trimmed.substring(2);
-                    questions.push(q);
-
-                    // Add to the scrollable list immediately
-                    const li = document.createElement('li');
-                    li.innerText = q;
-                    listEl.appendChild(li);
+                if (!/^decks\/[^/\\:]+\.md$/.test(file)) throw new Error('bad deck name');
+                const response = await fetch(file, { cache: 'no-cache' });
+                if (!response.ok) throw new Error(response.status);
+                for (const line of (await response.text()).split('\n').map(l => l.trim())) {
+                    if (/^#+ /.test(line)) {
+                        $('deck-title').textContent = document.title = line.replace(/^#+ /, '');
+                    } else if (line.startsWith('- ')) {
+                        cards.push(line.slice(2));
+                        const li = document.createElement('li');
+                        li.textContent = line.slice(2);
+                        $('full-list').append(li);
+                    }
                 }
-            });
-        }
-
-        // 3. Random Logic (No Repeats)
-        function drawQuestion() {
-            if (questions.length === 0) return;
-
-            // Simple logic: if only 1 item, just show it. 
-            if (questions.length === 1) {
-                document.getElementById('question-text').innerText = questions[0];
-                return;
+                if (!cards.length) throw new Error('empty deck');
+                $('count').textContent = `${cards.length} cards`;
+            } catch (e) {
+                cards = [];
+                $('deck-title').textContent = 'Deck not found';
+                $('question-text').textContent = 'Go back and pick another deck.';
+                $('draw-btn').disabled = true;
             }
-
-            let newIndex;
-            do {
-                newIndex = Math.floor(Math.random() * questions.length);
-            } while (newIndex === lastIndex); // Prevent same index twice in a row
-
-            lastIndex = newIndex;
-            
-            // Vibes: Add a tiny fade effect? For now, just swap text.
-            document.getElementById('question-text').innerText = questions[newIndex];
         }
 
-        // 4. Toggle List View
-        document.getElementById('toggle-list').addEventListener('click', () => {
-            const list = document.getElementById('full-list');
-            list.classList.toggle('hidden');
-            const btn = document.getElementById('toggle-list');
-            btn.innerText = list.classList.contains('hidden') ? "Show Full List" : "Hide List";
+        // Shuffles the whole deck, so every card comes up once before any repeats.
+        function shuffled() {
+            const pile = [...cards];
+            for (let i = pile.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [pile[i], pile[j]] = [pile[j], pile[i]];
+            }
+            if (pile.length > 1 && pile[0] === order[order.length - 1]) pile.reverse();
+            return pile;
+        }
+        function show() {
+            $('question-text').textContent = order[at];
+            $('count').textContent = `${at % cards.length + 1} of ${cards.length}`;
+            $('prev-btn').disabled = at === 0;
+        }
+        function next() {
+            if (!cards.length) return;
+            if (++at >= order.length) order.push(...shuffled());
+            show();
+        }
+        function back() { if (at > 0) { at--; show(); } }
+
+        $('draw-btn').addEventListener('click', next);
+        $('prev-btn').addEventListener('click', back);
+        document.addEventListener('keydown', e => {
+            if ($('qr-dialog').open) return;
+            if (e.key === 'ArrowRight') next();
+            if (e.key === 'ArrowLeft') back();
         });
-
-        document.getElementById('draw-btn').addEventListener('click', drawQuestion);
-
-        // Start
+        $('toggle-list').addEventListener('click', () => {
+            const open = $('full-list').hidden;
+            $('full-list').hidden = !open;
+            $('toggle-list').textContent = open ? 'Hide all cards' : 'Show all cards';
+            $('toggle-list').setAttribute('aria-expanded', open);
+        });
+        if (document.fullscreenEnabled) {
+            $('full-btn').hidden = false;
+            $('full-btn').addEventListener('click', () => $('stage').requestFullscreen());
+        }
         init();
     </script>
 </body>
