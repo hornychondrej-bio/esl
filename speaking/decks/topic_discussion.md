@@ -1,13 +1,13 @@
 # Big Discussion Questions
-- Should phones be banned at school?
-- Should people vote from the age of 16?
-- Is it harder to be a teenager now than 30 years ago?
-- Should all education be free?
+- You run the school for a week. What is your rule about phones, and who complains first?
+- What should a person understand before they get the vote?
+- What is harder for you than it was for your parents? What is easier?
+- Which kind of education should nobody have to pay for? Who pays instead?
 - What is worth protesting about?
-- Can money buy happiness?
-- Is social media doing more harm than good?
-- Should everyone do a year of community service?
+- What could money change in your life, and what couldn't it?
+- Which app would you delete for everybody, and what would we lose?
+- You must give a year to your community. What do you do?
 - When is it right to break a rule?
-- Do we need homework?
+- Which homework was actually worth doing, and why?
 - What have you changed your mind about?
 - What question should we be discussing instead of this one?
