@@ -1,23 +1,23 @@
 # Problems of the Modern World: discussion
 - Which is the most serious problem in the world today: poverty, conflict, climate change or poor mental health? Defend your choice.
-- Rich countries should accept more refugees than they do now. Do you agree?
-- A government should never negotiate with people who take hostages, even if lives are at risk. Do you agree?
+- Should rich countries accept more refugees than they do now? Why, or why not?
+- Should a government ever negotiate with people who take hostages? What if lives are at risk?
 - There is enough food in the world, so why do people still suffer from famine? Who is responsible?
 - Can violence ever be the right way to fight against injustice?
 - Is it better to send money to poor countries, or to help people at home first?
-- Freedom of speech should have limits. If you agree, who should decide where they are?
+- Should freedom of speech have limits? If so, who should decide where they are?
 - Would you buy a cheap T-shirt if you knew that a child had made it? Would you pay double for a fair one?
-- Companies should have to hire equal numbers of men and women. Fair, or a new kind of discrimination?
+- Should companies have to hire equal numbers of men and women? Is that fair, or a new kind of discrimination?
 - Do activists who block roads help their cause or damage it?
 - Is everybody in our country treated equally? Give reasons for your answer.
-- Flying should be much more expensive because of climate change. Who would win and who would lose?
+- Should flying be much more expensive because of climate change? Who would win and who would lose?
 - Can one person's choices really help the environment, or is it all up to governments and big companies?
-- Poor countries should be allowed to cut down their rainforests to make money. Rich countries did the same with their own forests. Do you agree?
+- Rich countries cut down their own forests to make money. Should poor countries be allowed to do the same with their rainforests?
 - Is it worth spending millions to save one species from extinction?
 - Should people who poach endangered animals go to prison, even if they do it to feed their families?
 - Is addiction to a phone as serious as addiction to alcohol or drugs?
-- Advertisements with edited photos of bodies should be banned. Do you agree?
-- Schools should teach mental health as a regular subject. What would you take out of the timetable to make space?
+- Should advertisements with edited photos of bodies be banned? Why, or why not?
+- Should schools teach mental health as a regular subject? What would you take out of the timetable to make space?
 - Is life today better or worse than it was 50 years ago? Which problems are new, and which have we solved?
 - Which jobs should never be done by AI, even if it does them better than people?
 - If AI takes over most jobs, should everybody get money from the state without working?
@@ -25,7 +25,7 @@
 - In many countries, people have fewer children than before. Is that a problem, or simply a free choice?
 - Why do many young adults start a family later than their parents did, or not at all? Is it about money, freedom or something else?
 - Some people are proud of being busy all the time. Why? Is it something to admire?
-- Everybody should work four days a week for the same pay. Do you agree?
+- Should everybody work four days a week for the same pay? Who would pay for it?
 - People have hundreds of contacts online, but many feel lonely. Is technology the cause or the cure?
 - Soon we may not be able to tell real photos and videos from fake ones. What will that change?
 - Will people your age ever be able to buy their own home? Whose job is it to solve this?
