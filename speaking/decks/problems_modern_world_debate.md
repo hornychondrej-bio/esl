@@ -17,7 +17,7 @@
 - Should people who poach endangered animals go to prison, even if they do it to feed their families?
 - Is addiction to a phone as serious as addiction to alcohol or drugs?
 - Should advertisements with edited photos of bodies be banned? Why, or why not?
-- Should schools teach mental health as a regular subject? What would you take out of the timetable to make space?
+- Should schools teach mental health as a regular subject? If so, what would you take out of the timetable to make space?
 - Is life today better or worse than it was 50 years ago? Which problems are new, and which have we solved?
 - Which jobs should never be done by AI, even if it does them better than people?
 - If AI takes over most jobs, should everybody get money from the state without working?
@@ -25,7 +25,7 @@
 - In many countries, people have fewer children than before. Is that a problem, or simply a free choice?
 - Why do many young adults start a family later than their parents did, or not at all? Is it about money, freedom or something else?
 - Some people are proud of being busy all the time. Why? Is it something to admire?
-- Should everybody work four days a week for the same pay? Who would pay for it?
+- Should everybody work four days a week for the same pay? If so, who would pay for it?
 - People have hundreds of contacts online, but many feel lonely. Is technology the cause or the cure?
 - Soon we may not be able to tell real photos and videos from fake ones. What will that change?
 - Will people your age ever be able to buy their own home? Whose job is it to solve this?
