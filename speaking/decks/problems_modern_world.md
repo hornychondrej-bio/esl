@@ -1,0 +1,41 @@
+# Problems of the Modern World: explain the word
+- access to education
+- activist
+- (digital) addiction
+- anxiety
+- basic needs
+- biodiversity
+- child labor
+- clear land
+- climate change
+- desertification
+- disagreement
+- discrimination
+- eating disorders
+- ecosystem
+- extinction
+- famine
+- freedom of speech / expression
+- habitat destruction
+- hijack
+- hostage
+- industrial waste
+- inequality
+- insecurity
+- kidnap
+- malnutrition
+- mental health
+- peer pressure
+- poach
+- (toxic) pollution
+- race, gender, sexual orientation
+- rainforest
+- refugee
+- separate families
+- soil erosion
+- substance abuse
+- terrorism
+- treat somebody unfairly
+- unrealistic (beauty) standards
+- violate rights
+- violence
