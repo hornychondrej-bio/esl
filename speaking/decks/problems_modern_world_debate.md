@@ -1,0 +1,21 @@
+# Problems of the Modern World: discussion
+- Which is the most serious problem in the world today: poverty, conflict, climate change or poor mental health? Defend your choice.
+- Rich countries should accept more refugees than they do now. Do you agree?
+- A government should never negotiate with people who take hostages, even if lives are at risk. Do you agree?
+- There is enough food in the world, so why do people still suffer from famine? Who is responsible?
+- Can violence ever be the right way to fight against injustice?
+- Is it better to send money to poor countries, or to help people at home first?
+- Freedom of speech should have limits. If you agree, who should decide where they are?
+- Would you buy a cheap T-shirt if you knew that a child had made it? Would you pay double for a fair one?
+- Companies should have to hire equal numbers of men and women. Fair, or a new kind of discrimination?
+- Do activists who block roads help their cause or damage it?
+- Is everybody in our country treated equally? Give reasons for your answer.
+- Flying should be much more expensive because of climate change. Who would win and who would lose?
+- Can one person's choices really help the environment, or is it all up to governments and big companies?
+- Poor countries should be allowed to cut down their rainforests to make money. Rich countries did the same with their own forests. Do you agree?
+- Is it worth spending millions to save one species from extinction?
+- Should people who poach endangered animals go to prison, even if they do it to feed their families?
+- Is addiction to a phone as serious as addiction to alcohol or drugs?
+- Advertisements with edited photos of bodies should be banned. Do you agree?
+- Schools should teach mental health as a regular subject. What would you take out of the timetable to make space?
+- Is life today better or worse than it was 50 years ago? Which problems are new, and which have we solved?

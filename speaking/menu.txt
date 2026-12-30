@@ -17,6 +17,7 @@ decks/topic_films_humour.md | Films, Songs and Humour
 decks/topic_landmarks.md | Places and Landmarks
 decks/topic_abroad.md | Going Abroad
 decks/topic_discussion.md | Big Discussion Questions
+decks/problems_modern_world_debate.md | Problems of the Modern World: Discussion
 decks/topic_listening.md | Listening and Accents
 decks/topic_translation.md | Lost in Translation
 decks/topic_feelings.md | Feelings
