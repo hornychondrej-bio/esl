@@ -19,3 +19,13 @@
 - Advertisements with edited photos of bodies should be banned. Do you agree?
 - Schools should teach mental health as a regular subject. What would you take out of the timetable to make space?
 - Is life today better or worse than it was 50 years ago? Which problems are new, and which have we solved?
+- Which jobs should never be done by AI, even if it does them better than people?
+- If AI takes over most jobs, should everybody get money from the state without working?
+- Is it still worth studying for years if AI may be able to do your future job?
+- In many countries, people have fewer children than before. Is that a problem, or simply a free choice?
+- Why do many young adults start a family later than their parents did, or not at all? Is it about money, freedom or something else?
+- Some people are proud of being busy all the time. Why? Is it something to admire?
+- Everybody should work four days a week for the same pay. Do you agree?
+- People have hundreds of contacts online, but many feel lonely. Is technology the cause or the cure?
+- Soon we may not be able to tell real photos and videos from fake ones. What will that change?
+- Will people your age ever be able to buy their own home? Whose job is it to solve this?
