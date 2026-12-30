@@ -17,7 +17,7 @@
 - Should people who poach endangered animals go to prison, even if they do it to feed their families?
 - Is addiction to a phone as serious as addiction to alcohol or drugs?
 - Advertisements can now use perfect-looking people made by AI. Should unrealistic images of bodies be banned? Why, or why not?
-- Should schools teach mental health as a regular subject? If so, what would you take out of the timetable to make space?
+- Should schools teach wellbeing as a regular subject? If so, what would you take out of the timetable to make space?
 - Is life today better or worse than it was 50 years ago? Which problems are new, and which have we solved?
 - Which jobs should never be done by AI, even if it does them better than people?
 - If AI takes over most jobs, should everybody get money from the state without working?
